@@ -205,6 +205,8 @@ To update, run `claude plugin marketplace update idea-autopsy && claude plugin u
 /autopsy --slug pitch what should I pivot to?  # strategy from the latest assessment
 ```
 
+The command's full name is `/idea-autopsy:autopsy`. Use that if another plugin you have installed also has an `/autopsy`.
+
 | Flag | Effect |
 |---|---|
 | `--slug NAME` | Select a saved idea ledger. |
